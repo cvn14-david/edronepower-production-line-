@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>旭暉三廠｜2F 空間規劃</title>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>旭暉三廠｜V16 雙指操作版</title>
 <style>
 :root{color-scheme:dark;--bg:#101820;--panel:#19232e;--line:#31414e;--cyan:#5dcbd2;--mut:#95a8b5}*{box-sizing:border-box}body{margin:0;font:14px system-ui,"Microsoft JhengHei",sans-serif;color:#e6edf2;background:var(--bg);height:100dvh;display:grid;grid-template-rows:65px 1fr 32px;overflow:hidden}header{display:flex;align-items:center;padding:0 20px;border-bottom:1px solid var(--line);gap:18px;background:#13202a}header b{font-size:18px;letter-spacing:1px}header small{color:var(--mut)}main{display:grid;grid-template-columns:280px 1fr 254px;min-height:0}aside{overflow:auto;padding:14px;background:var(--panel);border-right:1px solid var(--line)}aside:last-child{border-right:0;border-left:1px solid var(--line)}h3{font-size:12px;color:var(--mut);letter-spacing:1.5px;margin:20px 0 9px}h3:first-child{margin-top:0}button,input,select{font:inherit;color:inherit;background:#22323f;border:1px solid #425565;border-radius:5px;padding:8px;min-width:0}button{cursor:pointer}button:hover{border-color:var(--cyan)}button.active{background:#18464b;border-color:#60d0d7;color:#a5f6f5}.row{display:flex;gap:6px;margin:6px 0}.row>*{flex:1}.small{font-size:12px;color:var(--mut);line-height:1.6}label{display:flex;align-items:center;gap:8px;margin:7px 0}label input[type=number]{width:82px;margin-left:auto}input[type=checkbox]{accent-color:#58cbd1}.layer{display:flex;align-items:center;gap:6px;font-size:11px;white-space:nowrap;overflow:hidden;margin:3px 0}.layer span{overflow:hidden;text-overflow:ellipsis;flex:1}.sw{width:10px;height:10px;border-radius:2px}.list{max-height:37vh;overflow:auto}.stage{position:relative;min-width:0;min-height:0;background:#111d28}canvas{width:100%;height:100%;display:block;touch-action:none}.toolbar{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}.toolbar button{pointer-events:auto;background:#192b39ee}.tip{position:absolute;bottom:12px;left:12px;padding:8px 12px;background:#13202ae6;border:1px solid #394b56;border-radius:5px;font-size:12px;pointer-events:none}.empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#101b26;z-index:3;padding:20px}.empty h2{font-size:26px}.empty button{justify-self:center;padding:12px 25px;background:#174e54}.hidden{display:none!important}footer{display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:11px;background:#10202b;color:#a3b5c2}.notice{border:1px solid #796841;color:#e6c688;padding:9px;border-radius:5px;font-size:12px;line-height:1.5}.equipment{padding:8px;border:1px solid var(--line);margin:6px 0;border-radius:5px;cursor:pointer}.equipment.sel{border-color:var(--cyan)}.cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:24px;pointer-events:none;color:#c1eced}.badge{margin-left:auto;color:var(--cyan);font-size:12px}.stage #coord{position:absolute;right:12px;bottom:13px;font-size:12px;background:#12202a;padding:8px;border-radius:6px}.mobile{display:none}@media(max-width:900px){main{grid-template-columns:220px 1fr}aside:last-child{display:none}.mobile{display:inline}header small{display:none}}@media(max-width:620px){main{grid-template-columns:1fr}aside{display:none}main.showLeft aside:first-child,main.showRight aside:last-child{display:block;position:absolute;z-index:4;top:65px;bottom:32px;width:250px}main.showRight aside:last-child{right:0}header{padding:0 8px;gap:8px}header b{font-size:14px}.tip{max-width:76%;font-size:10px}}
 #area10{margin:16px 0;padding:10px;background:#101e29;border:1px solid #38515e;border-radius:8px}#area10 table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums;text-align:right}#area10 td,#area10 th{padding:7px 0;border-bottom:1px solid #2b3d49}#area10 th{color:#9db4c3;font-weight:500}#area10 tr>:first-child{text-align:left}#area10 label{font-size:12px;margin:3px 0;gap:4px}#area10 input{margin:0}#area10 tfoot{color:#b3f4eb;font-weight:bold}#area10 select{width:100%;font-size:12px;padding:6px;margin:9px 0 5px}#share10{font-size:12px;line-height:1.8;color:#bdebe6}.az10{position:absolute;transform:translate(-50%,-50%);background:#101c28ed;padding:4px 7px;border-radius:5px;box-shadow:0 2px 6px #0004;border:1px solid currentColor;font-size:12px;white-space:nowrap;pointer-events:none}.az10 b{display:block;color:white;text-align:center}.stage{overflow:hidden}#area10 summary{cursor:pointer;margin-top:6px}#area10 button{font-size:12px;padding:6px}
@@ -18,7 +18,7 @@
 #floor12{grid-template-columns:280px minmax(0,1fr) 254px;grid-template-rows:minmax(0,1fr) 32px}#side12,#right16{background:var(--panel);overflow:auto;padding:14px;border-right:1px solid var(--line);min-height:0}#right16{border-left:1px solid var(--line)}#zones14{margin:16px 0}#zones14 table{width:100%;font-size:12px;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}#zones14 tr>:first-child{text-align:left}#zones14 td,#zones14 th,#zones14 #total14{border:0;border-bottom:1px solid #2b3d49;padding:6px 0;font-size:12px;font-weight:400}#zones14 th{color:#9db4c3}#zones14 tfoot{color:#b3f4eb}#zones14 label{margin:2px 0;gap:4px}#zones14 input{margin:0}#equipMenu16,#closeRight16,#back12{display:none}#paper12 .toolbar button.active{background:#18464b;color:#a5f6f5;border-color:#60d0d7}#paper12 .toolbar{z-index:4}#side12 h3:first-child{margin-top:0}
 @media(max-width:900px){#floor12{grid-template-columns:220px minmax(0,1fr)}#equipMenu16,#closeRight16{display:block}#right16{display:none;position:absolute;right:0;top:0;bottom:0;z-index:9;width:250px}#right16.open12{display:block}#side12{padding:8px}#zones14{padding:4px}#zones14 td,#zones14 th,#zones14 #total14{font-size:11px}}
 @media(max-width:760px){#floor12{grid-template-columns:1fr}#side12{z-index:9}#back12{display:block;position:sticky;bottom:0}#paper12 .toolbar button{padding:5px;font-size:12px}}
-</style>
+@media(pointer:coarse){#paper12::after,main section:has(#canvas)::after{content:'雙指縮放・平移';position:absolute;right:10px;bottom:40px;background:#10242bd9;color:#aff6eb;padding:4px 9px;border-radius:5px;font-size:11px;pointer-events:none;z-index:2}canvas{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}}</style>
 <header><b>旭暉三廠 · V16</b><div id="level12"><button id="one12">1F 一樓</button><button id="two12" class="active">2F 二樓</button></div><button class="mobile" onclick="document.querySelector('main').classList.toggle('showLeft')">圖層</button><button class="mobile" onclick="document.querySelector('main').classList.toggle('showRight')">設備</button><span class="badge" id="source">尚未載入圖檔</span></header><div id="floor12" hidden>
 <div id="side12"><h3>圖面 / 版本</h3><div class="row"><button id="current16" class="active">現況</button><button id="clear16">清空</button><button id="plan16">規劃</button></div><button id="open16" style="width:100%">載入原始 DXF</button><input type="file" id="file16" accept=".dxf" hidden><div class="small" id="stats16">三廠一二樓平面圖 (1).dxf<br>12,796 個多段線 / 29 圖層</div><div id="zones14"><h3>分區面積 · 估算</h3><div class="row"><button id="plan14">兩區俯視</button><button id="hide16">隱藏色塊</button></div>
 <table><thead><tr><th>旭翔</th><th>m²</th><th>坪</th><th>占比</th></tr></thead><tbody>
@@ -132,6 +132,67 @@ function measure15(prefix,surfaces,ratio,active,before){
  if(e.key==='Enter'&&mode==='poly')finish()
  });
  for(const s of surfaces){
+ const fingers=new Map();
+ let multi=false,prior=null,tap=null;
+ function pair(){
+  const [a,b]=fingers.values(),r=s.getBoundingClientRect();
+  return [(a[0]+b[0])/2-r.left-s.clientWidth/2,(a[1]+b[1])/2-r.top-s.clientHeight/2,Math.max(12,Math.hypot(a[0]-b[0],a[1]-b[1]))]
+ }
+ function changePair(a,b){
+  const h=Math.max(1,s.clientHeight),factor=b[2]/a[2],dx=b[0]-a[0],dy=b[1]-a[1];
+  if(s===cv){
+   let old=k;k=Math.max(.3,Math.min(15000,k*factor));
+   cx+=a[0]/old-b[0]/k;cy+=b[1]/k-a[1]/old;queue();return
+  }
+  const viewMode=mode13,angle=yaw,person=pos;
+  const c=Math.cos(angle),sn=Math.sin(angle);
+  if(viewMode==='walk'){
+   const f=4*Math.log(factor)+dy*6/h,r=-dx*6/h;
+   person[0]+=sn*f+c*r;person[2]+=sn*r-c*f;
+  }else{
+   const top=viewMode==='top',t=top?1.1:2*Math.tan(.82/2),p=top?Math.PI/2:pitch;
+   function offset(pt,d){
+    const y=pt[1]*t/h,q=Math.max(.17,Math.sin(p)+y*Math.cos(p));
+    return [pt[0]*d*t/h*Math.sin(p)/q,-y*d/q]
+   }
+   const from=offset(a,dist);
+   dist=Math.max(.8,Math.min(1500,dist/factor));
+   const to=offset(b,dist),x=from[0]-to[0],z=from[1]-to[1];
+   center[0]+=x*c+z*sn;center[2]+=x*sn-z*c
+  }
+  queue()
+ }
+ function touch(e){
+  if(e.pointerType!=='touch')return;
+  const id=e.pointerId,xy=[e.clientX,e.clientY];
+  if(e.type==='pointerdown'){
+   s.setPointerCapture(id);
+   if(!fingers.size){prior=points.slice();tap=xy}
+   fingers.set(id,xy);
+   if(fingers.size>=2){
+    multi=true;tap=null;last=drag13=null;
+    if(down){points=prior;down=cursor=null;update()}
+   }
+  }else if(!fingers.has(id))return;
+  if(multi){
+   e.stopImmediatePropagation();if(e.cancelable)e.preventDefault();
+   if(e.type==='pointermove'){
+    if(fingers.size===2){const old=pair();fingers.set(id,xy);changePair(old,pair())}
+    else fingers.set(id,xy)
+   }else if(e.type!=='pointerdown'){fingers.delete(id);if(!fingers.size)multi=false}
+   return
+  }
+  if(e.type==='pointermove'){
+   fingers.set(id,xy);if(tap&&Math.hypot(xy[0]-tap[0],xy[1]-tap[1])>7)tap=null
+  }else if(e.type!=='pointerdown'){
+   fingers.delete(id);
+   if(e.type==='pointerup'&&tap&&s===cv&&!mode&&action16)take16(e);
+   tap=null
+  }
+ }
+ for(const event of ['pointerdown','pointermove','pointerup','pointercancel','lostpointercapture'])s.addEventListener(event,touch,{capture:true,passive:false});
+ window.addEventListener('blur',()=>{if(fingers.size){fingers.clear();down=cursor=tap=null;multi=false;last=drag13=null;}})
+
  function hit(e){let b=s.getBoundingClientRect();return unproject&&unproject(e.clientX-b.left,e.clientY-b.top)}
  s.addEventListener('pointerdown',e=>{if(!mode||e.button!==0||e.shiftKey)return;e.stopImmediatePropagation();e.preventDefault();s.setPointerCapture(e.pointerId);down=[e.clientX,e.clientY,hit(e),e.pointerId];visible=true},true);
  s.addEventListener('pointermove',e=>{if(!mode||!unproject||(!down&&e.buttons))return;e.stopImmediatePropagation();
@@ -500,7 +561,7 @@ el('search12').oninput=()=>{for(const p of paths)p.row.style.display=p.name.toLo
 function zoom(f,x=0,y=0){if(mode13!=="plan"){zoom13(f);return}let old=k;k=Math.min(15000,Math.max(.3,k*f));cx+=x*(1/old-1/k);cy-=y*(1/old-1/k);queue()}
 el('plus12').onclick=()=>zoom(1.35);el('minus12').onclick=()=>zoom(1/1.35);
 cv.onwheel=e=>{e.preventDefault();zoom(Math.exp(-Math.sign(e.deltaY)*.18),e.offsetX-cv.clientWidth/2,e.offsetY-cv.clientHeight/2)};
-cv.onpointerdown=e=>{if(take16(e))return;cv.setPointerCapture(e.pointerId);last=[e.clientX,e.clientY]};
+cv.onpointerdown=e=>{if(e.pointerType!=='touch'&&take16(e))return;if(e.pointerType==='touch'&&action16)return;cv.setPointerCapture(e.pointerId);last=[e.clientX,e.clientY]};
 cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>last=null;
 cv.onpointermove=e=>{if(last){cx-=(e.clientX-last[0])/k;cy+=(e.clientY-last[1])/k;last=[e.clientX,e.clientY];queue()}
  status.textContent='1F　CAD  '+(cx+(e.offsetX-cv.clientWidth/2)/k).toFixed(3)+' , '+(cy-(e.offsetY-cv.clientHeight/2)/k).toFixed(3)+'　｜　拖曳平移 · 滾輪縮放 · 雙擊回到廠房'};
@@ -976,6 +1037,64 @@ function measure15(prefix,surfaces,ratio,active,before){
  if(e.key==='Enter'&&mode==='poly')finish()
  });
  for(const s of surfaces){
+ const fingers=new Map();
+ let multi=false,prior=null,tap=null;
+ function pair(){
+  const [a,b]=fingers.values(),r=s.getBoundingClientRect();
+  return [(a[0]+b[0])/2-r.left-s.clientWidth/2,(a[1]+b[1])/2-r.top-s.clientHeight/2,Math.max(12,Math.hypot(a[0]-b[0],a[1]-b[1]))]
+ }
+ function changePair(a,b){
+  const h=Math.max(1,s.clientHeight),factor=b[2]/a[2],dx=b[0]-a[0],dy=b[1]-a[1];
+  if(!data)return;
+  const viewMode=cam,angle=cam==='walk'?walkYaw:cam==='top'?0:-yaw,person=walkPos;
+  const c=Math.cos(angle),sn=Math.sin(angle);
+  if(viewMode==='walk'){
+   const f=4*Math.log(factor)+dy*6/h,r=-dx*6/h;
+   person[0]+=sn*f+c*r;person[2]+=sn*r-c*f;
+  }else{
+   const top=viewMode==='top',t=top?1.1:2*Math.tan(.85/2),p=top?Math.PI/2:pitch;
+   function offset(pt,d){
+    const y=pt[1]*t/h,q=Math.max(.17,Math.sin(p)+y*Math.cos(p));
+    return [pt[0]*d*t/h*Math.sin(p)/q,-y*d/q]
+   }
+   const from=offset(a,dist);
+   dist=Math.max(.2,Math.min(extent*8,dist/factor));
+   const to=offset(b,dist),x=from[0]-to[0],z=from[1]-to[1];
+   center[0]+=x*c+z*sn;center[2]+=x*sn-z*c
+  }
+  drawDirty=true;
+ }
+ function touch(e){
+  if(e.pointerType!=='touch')return;
+  const id=e.pointerId,xy=[e.clientX,e.clientY];
+  if(e.type==='pointerdown'){
+   s.setPointerCapture(id);
+   if(!fingers.size){prior=points.slice();tap=xy}
+   fingers.set(id,xy);
+   if(fingers.size>=2){
+    multi=true;tap=null;pointer=null;
+    if(down){points=prior;down=cursor=null;update()}
+   }
+  }else if(!fingers.has(id))return;
+  if(multi){
+   e.stopImmediatePropagation();if(e.cancelable)e.preventDefault();
+   if(e.type==='pointermove'){
+    if(fingers.size===2){const old=pair();fingers.set(id,xy);changePair(old,pair())}
+    else fingers.set(id,xy)
+   }else if(e.type!=='pointerdown'){fingers.delete(id);if(!fingers.size)multi=false}
+   return
+  }
+  if(e.type==='pointermove'){
+   fingers.set(id,xy);if(tap&&Math.hypot(xy[0]-tap[0],xy[1]-tap[1])>7)tap=null
+  }else if(e.type!=='pointerdown'){
+   fingers.delete(id);
+   if(!tap&&pointer)pointer.moved=true;
+   tap=null
+  }
+ }
+ for(const event of ['pointerdown','pointermove','pointerup','pointercancel','lostpointercapture'])s.addEventListener(event,touch,{capture:true,passive:false});
+ window.addEventListener('blur',()=>{if(fingers.size){fingers.clear();down=cursor=tap=null;multi=false;pointer=null;}})
+
  function hit(e){let b=s.getBoundingClientRect();return unproject&&unproject(e.clientX-b.left,e.clientY-b.top)}
  s.addEventListener('pointerdown',e=>{if(!mode||e.button!==0||e.shiftKey)return;e.stopImmediatePropagation();e.preventDefault();s.setPointerCapture(e.pointerId);down=[e.clientX,e.clientY,hit(e),e.pointerId];visible=true},true);
  s.addEventListener('pointermove',e=>{if(!mode||!unproject||(!down&&e.buttons))return;e.stopImmediatePropagation();
